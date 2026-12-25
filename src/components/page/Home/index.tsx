@@ -4,29 +4,20 @@ import Section from "~/components/ui/Section";
 import Splash from "~/components/ui/Splash";
 import booksJson from "~/consts/books.json";
 import webArticlesJson from "~/consts/web-articles.json";
+import type { Articles, Books } from "~/types/const";
 import { cn } from "~/utils/cn";
 
 export default function Home() {
-  const articles = webArticlesJson.sort((a, b) => {
-    return Number(b.No) - Number(a.No);
-  }) as {
-    No: string;
-    url: string;
-    title: string;
-    description: string;
-    // 存在しない場合は""（空文字列）になる
-    image: string;
-  }[];
-  const books = [...booksJson].sort((a, b) => {
-    return Number(b.No) - Number(a.No);
-  }) as {
-    No: string;
-    url: string;
-    title: string;
-    description: string;
-    // 存在しない場合は""（空文字列）になる
-    image: string;
-  }[];
+  const articles = webArticlesJson
+    .sort((a, b) => {
+      return Number(b.No) - Number(a.No);
+    })
+    .slice(0, 10) as Articles;
+  const books = [...booksJson]
+    .sort((a, b) => {
+      return Number(b.No) - Number(a.No);
+    })
+    .slice(0, 10) as Books;
 
   return (
     <>
@@ -37,7 +28,7 @@ export default function Home() {
         backgroundColor="bg-gray-400"
       />
       <div className={cn("m-auto max-w-7xl p-6")}>
-        <Section title="Recent Articles - 最近読んだ記事">
+        <Section title="Recent Articles - 最近読んだ記事" href="/articles">
           <Carousel
             slides={articles.map((article) => (
               <Card
@@ -53,7 +44,7 @@ export default function Home() {
             ))}
           />
         </Section>
-        <Section title="Books - 読んだ本">
+        <Section title="Books - 読んだ本" href="/books">
           <Carousel
             slides={books.map((book) => (
               <Card
