@@ -2182,5 +2182,82 @@
     "title": "チームラボによる過去最大規模のミュージアム「チームラボ TOKYO（仮称）」が有明に2032年開館へ",
     "description": "約3万平米規模のミュージアムや、広場、カフェなどを併設",
     "image": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-09/c8a5ebf8/teamlab-1.jpg?w=1200"
+  },
+  {
+    "No": "313",
+    "url": "https://share.google/twke8OMoJC2bMW7pH",
+    "title": "国家サイバー統括室、事業者向けに不正アクセス対策のポイントをまとめた資料を公開　ウェブサイト・モバイルアプリで基本的な対策の徹底を呼びかけ",
+    "description": "内閣官房国家サイバー統括室（NCO）は11月5日、事業者向けに個人情報の漏えいなどにつながる不正アクセスへの対策例をまとめた資料を公開した。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2154/286/01.png"
+  },
+  {
+    "No": "314",
+    "url": "https://www.nikkei.com/article/DGXZQOUB304NH0Q6A031C2000000/",
+    "title": "証券口座に再び不正取引リスクが高まる　「パスキー」頼みではなく、Googleなどアカウント管理が重要 - 日本経済新聞",
+    "description": "証券口座の不正取引への警戒が再び強まっている。2025年に相次いだ不正取引被害を踏まえ、インターネット取引ができる証券会社の多くは「パスキー」と呼ばれる本人確認の仕組みを導入した。パスキー自体は効果の高い技術だが、利用者に不備があると「攻撃」を防げないことがある。アップルアカウントやグーグルアカウントの乗っ取り被害にご注意ください――。SBI証券やSMBC日興証券、マネックス証券などは自社サイ",
+    "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3832868005112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=33b2e90cadc049987083bb017f93820e"
+  },
+  {
+    "No": "315",
+    "url": "https://developer.chrome.com/docs/modern-web-guidance/get-started?hl=ja#installation?utm_source=newsletter&utm_medium=email&utm_campaign=modern_web_guidance_gdp_nov26&utm_id=modern_web_guidance_nov26&utm_content=install_the_skill#installation",
+    "title": "Modern Web Guidance を使ってみる  |  Chrome for Developers",
+    "description": "Modern Web Guidance の使用を開始する方法について説明します。",
+    "image": "https://developer.chrome.com/static/docs/modern-web-guidance/get-started/image/cover.png?hl=ja"
+  },
+  {
+    "No": "316",
+    "url": "https://gigazine.net/news/20261117-kde-documentary/",
+    "title": "Windowsに対抗する無料のデスクトップ環境はどう生まれたのか？「KDE」開発者たちの30年間を描く映画が公開",
+    "description": "Linux向けのデスクトップ環境「KDE Plasma」などを開発するオープンソースプロジェクト「KDE」の30年間の歴史を振り返るドキュメンタリー映画「KDE: The Documentary — The Story of Free Software Underdogs」が公開されました。Windowsなどの商用OSに対抗する無料のデスクトップ環境を作ろうとした開発者たちの挑戦や開発を巡る対立、技術的な失敗と成功が描かれています。",
+    "image": "https://i.gzn.jp/img/2026/11/17/kde-documentary/00.png"
+  },
+  {
+    "No": "317",
+    "url": "https://share.google/1fHHF6V7HWC2JTN8z",
+    "title": "ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始",
+    "description": "HashiCorpの共同創業者ミッチェル・ハシモト氏が現在CEO兼創業者を務めるSuperlogicalは、同社初のプロダクトとなるターミナルマルチプレクサ「Rex」のMac版を正式にリリースしました。 iOS版も提供が開始され、Windo...",
+    "image": "https://www.publickey1.jp/2026/rex4mac-ga01.png"
+  },
+  {
+    "No": "318",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162300.html",
+    "title": "「Active Directory」の仕組みを解説する日本語技術書が「GitHub」で無償公開／「Windows Server 2025」が対象。全76章、図1,400点・画面2,300点のボリューム【やじうまの杜】",
+    "description": "「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。",
+    "image": "https://forest.watch.impress.co.jp/img/wf/list/2162/300/image_top.png"
+  },
+  {
+    "No": "319",
+    "url": "https://design.digital.go.jp/",
+    "title": "デジタル庁 サービスデザインポータル",
+    "description": "",
+    "image": "https://design.digital.go.jp/ogp.png"
+  },
+  {
+    "No": "320",
+    "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+    "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁",
+    "description": "デジタル庁は、デジタル社会形成の司令塔として、未来志向のDX（デジタル・トランスフォーメーション）を大胆に推進し、デジタル時代の官民のインフラを一気呵成に作り上げることを目指します。",
+    "image": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png"
+  },
+  {
+    "No": "321",
+    "url": "https://exawizards.com/column/ai-trend/news-12-19-2026/",
+    "title": "「史上最大のコンピューター基盤の刷新」が始まった　Anthropicが新言語を公開 - AI新聞",
+    "description": "米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。AIがプログラムの大半を書く時代を想定したものだ。 米ベンチャーキャピタルのAndreessen Horowitz（a16z）でイ […]",
+    "image": "https://exawizards.com/column/wp-content/uploads/2026/12/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-12-19-9.29.08-1024x569.png"
+  },
+  {
+    "No": "322",
+    "url": "https://techfeed.io/entries/6b2708b8423e16d951b85e4d",
+    "title": "TechFeed - エンジニアのための技術情報収集＆共有プラットフォーム",
+    "description": "TechFeed is a technical information collection and sharing platform created by engineers for engineers.",
+    "image": "https://techfeed.io/images/ogp/ogimage.png"
+  },
+  {
+    "No": "323",
+    "url": "https://www.lifehacker.jp/article/2612-android-phone-pc-desk-accessory/",
+    "title": "古いAndroidスマホが、私のPCデスクで一番便利なガジェットになった | ライフハッカー・ジャパン",
+    "description": "古いAndroidスマートフォンを無料のオープンソースツールPhoneBoxでPCのタッチ操作パネルやサブディスプレイとして活用する方法。USBやWi-Fi接続により、PCの動作状況のリアルタイム確認やアプリのショートカット操作が可能になる。",
+    "image": "https://media.loom-app.com/loom/2026/12/21/16c1ff08-d190-4e1a-ae1f-65c9fd2bec81/original.jpg?w=1200&h=630&f=jpg"
   }
 ]
