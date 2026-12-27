@@ -11,8 +11,10 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as AppRouteRouteImport } from './routes/_app/route'
 import { Route as AppIndexRouteImport } from './routes/_app/index'
-import { Route as AppProductsRouteImport } from './routes/_app/products'
 import { Route as AppAboutRouteImport } from './routes/_app/about'
+import { Route as AppArticlesRouteImport } from './routes/_app/articles'
+import { Route as AppBooksRouteImport } from './routes/_app/books'
+import { Route as AppProductsRouteImport } from './routes/_app/products'
 
 const AppRouteRoute = AppRouteRouteImport.update({
   id: '/_app',
@@ -23,24 +25,38 @@ const AppIndexRoute = AppIndexRouteImport.update({
   path: '/',
   getParentRoute: () => AppRouteRoute,
 } as any)
-const AppProductsRoute = AppProductsRouteImport.update({
-  id: '/products',
-  path: '/products',
-  getParentRoute: () => AppRouteRoute,
-} as any)
 const AppAboutRoute = AppAboutRouteImport.update({
   id: '/about',
   path: '/about',
+  getParentRoute: () => AppRouteRoute,
+} as any)
+const AppArticlesRoute = AppArticlesRouteImport.update({
+  id: '/articles',
+  path: '/articles',
+  getParentRoute: () => AppRouteRoute,
+} as any)
+const AppBooksRoute = AppBooksRouteImport.update({
+  id: '/books',
+  path: '/books',
+  getParentRoute: () => AppRouteRoute,
+} as any)
+const AppProductsRoute = AppProductsRouteImport.update({
+  id: '/products',
+  path: '/products',
   getParentRoute: () => AppRouteRoute,
 } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof AppIndexRoute
   '/about': typeof AppAboutRoute
+  '/articles': typeof AppArticlesRoute
+  '/books': typeof AppBooksRoute
   '/products': typeof AppProductsRoute
 }
 export interface FileRoutesByTo {
   '/about': typeof AppAboutRoute
+  '/articles': typeof AppArticlesRoute
+  '/books': typeof AppBooksRoute
   '/products': typeof AppProductsRoute
   '/': typeof AppIndexRoute
 }
@@ -48,15 +64,24 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/_app': typeof AppRouteRouteWithChildren
   '/_app/about': typeof AppAboutRoute
+  '/_app/articles': typeof AppArticlesRoute
+  '/_app/books': typeof AppBooksRoute
   '/_app/products': typeof AppProductsRoute
   '/_app/': typeof AppIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/about' | '/products'
+  fullPaths: '/' | '/about' | '/articles' | '/books' | '/products'
   fileRoutesByTo: FileRoutesByTo
-  to: '/about' | '/products' | '/'
-  id: '__root__' | '/_app' | '/_app/about' | '/_app/products' | '/_app/'
+  to: '/about' | '/articles' | '/books' | '/products' | '/'
+  id:
+    | '__root__'
+    | '/_app'
+    | '/_app/about'
+    | '/_app/articles'
+    | '/_app/books'
+    | '/_app/products'
+    | '/_app/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -79,13 +104,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppIndexRouteImport
       parentRoute: typeof AppRouteRoute
     }
-    '/_app/products': {
-      id: '/_app/products'
-      path: '/products'
-      fullPath: '/products'
-      preLoaderRoute: typeof AppProductsRouteImport
-      parentRoute: typeof AppRouteRoute
-    }
     '/_app/about': {
       id: '/_app/about'
       path: '/about'
@@ -93,17 +111,42 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppAboutRouteImport
       parentRoute: typeof AppRouteRoute
     }
+    '/_app/articles': {
+      id: '/_app/articles'
+      path: '/articles'
+      fullPath: '/articles'
+      preLoaderRoute: typeof AppArticlesRouteImport
+      parentRoute: typeof AppRouteRoute
+    }
+    '/_app/books': {
+      id: '/_app/books'
+      path: '/books'
+      fullPath: '/books'
+      preLoaderRoute: typeof AppBooksRouteImport
+      parentRoute: typeof AppRouteRoute
+    }
+    '/_app/products': {
+      id: '/_app/products'
+      path: '/products'
+      fullPath: '/products'
+      preLoaderRoute: typeof AppProductsRouteImport
+      parentRoute: typeof AppRouteRoute
+    }
   }
 }
 
 interface AppRouteRouteChildren {
   AppAboutRoute: typeof AppAboutRoute
+  AppArticlesRoute: typeof AppArticlesRoute
+  AppBooksRoute: typeof AppBooksRoute
   AppProductsRoute: typeof AppProductsRoute
   AppIndexRoute: typeof AppIndexRoute
 }
 
 const AppRouteRouteChildren: AppRouteRouteChildren = {
   AppAboutRoute: AppAboutRoute,
+  AppArticlesRoute: AppArticlesRoute,
+  AppBooksRoute: AppBooksRoute,
   AppProductsRoute: AppProductsRoute,
   AppIndexRoute: AppIndexRoute,
 }

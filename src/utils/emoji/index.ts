@@ -13,7 +13,7 @@ export function getRandomEmoji() {
     const emoji = String.fromCodePoint(code);
 
     // 絵文字として表示できない「🣆（MISSING CHARACTER GLYPH）」は除外する。
-    if (emoji !== " 🣆") {
+    if (emoji !== "🣆") {
       return emoji;
     }
   }
