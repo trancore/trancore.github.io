@@ -1,6 +1,9 @@
-﻿import { render, screen } from "@testing-library/react";
+// @vitest-environment jsdom
+
+import { cleanup, render, screen } from "@testing-library/react";
+
 import type { ReactNode } from "react";
-import { describe, expect, it, vi } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import LinkButton from "./index";
 
 vi.mock("@tanstack/react-router", () => ({
@@ -11,32 +14,34 @@ vi.mock("@tanstack/react-router", () => ({
   ),
 }));
 
+afterEach(cleanup);
+
 describe("components/common/Link/LinkButton", () => {
   it("リンクテキストが表示される", () => {
-    render(<LinkButton text="Docs" to="/docs" />);
+    render(<LinkButton text="About" to="/about" />);
 
-    expect(screen.getByText("Docs")).toBeTruthy();
+    expect(screen.getByRole("link", { name: "About" })).toBeTruthy();
   });
 
   it("デフォルトで bg-black が付与される", () => {
-    render(<LinkButton text="Default" to="/default" />);
+    render(<LinkButton text="Default" to="/" />);
 
     const wrapper = screen.getByText("Default").parentElement;
     expect(wrapper?.className).toContain("bg-black");
   });
 
   it("backgroundColor を指定すると上書きされる", () => {
-    render(
-      <LinkButton text="Custom" to="/custom" backgroundColor="bg-blue-500" />,
-    );
+    render(<LinkButton text="Custom" to="/" backgroundColor="bg-blue-500" />);
 
     const wrapper = screen.getByText("Custom").parentElement;
     expect(wrapper?.className).toContain("bg-blue-500");
   });
 
   it("Link に to が渡される", () => {
-    render(<LinkButton text="Route" to="/route" />);
+    render(<LinkButton text="Products" to="/products" />);
 
-    expect(screen.getByTestId("link").getAttribute("data-to")).toBe("/route");
+    expect(screen.getByTestId("link").getAttribute("data-to")).toBe(
+      "/products",
+    );
   });
 });

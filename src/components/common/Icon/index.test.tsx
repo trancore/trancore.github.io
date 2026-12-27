@@ -1,6 +1,11 @@
-﻿import { render } from "@testing-library/react";
-import { describe, expect, it } from "vitest";
+// @vitest-environment jsdom
+
+import { cleanup, render } from "@testing-library/react";
+
+import { afterEach, describe, expect, it } from "vitest";
 import Icon from "./index";
+
+afterEach(cleanup);
 
 describe("components/common/Icon", () => {
   it("デフォルトのサイズとカラーで Bars3Icon を描画する", () => {
@@ -9,12 +14,12 @@ describe("components/common/Icon", () => {
 
     expect(svg).not.toBeNull();
     expect(svg?.getAttribute("class")).toContain("size-6");
-    expect(svg?.getAttribute("class")).toContain("stroke-black");
+    expect(svg?.getAttribute("stroke")).toBe("currentColor");
   });
 
-  it("size と color を上書きできる", () => {
+  it("size と strokeColor を指定できる", () => {
     const { container } = render(
-      <Icon type="BARS" size={48} color="stroke-white" />,
+      <Icon type="BARS" size={48} strokeColor="stroke-white" />,
     );
     const svg = container.querySelector("svg");
 
